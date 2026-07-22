@@ -44,3 +44,7 @@ htmlcov/
 # Misc
 *.swp
 *.tmp
+
+# Sensitive Data and Temporary Files
+Notes/
+SENSITIVE.MD
